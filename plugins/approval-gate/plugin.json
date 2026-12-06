@@ -1,0 +1,7 @@
+{
+  "id": "approval-gate",
+  "version": "1.0.0",
+  "category": "governance",
+  "enabled": true,
+  "description": "Human-in-the-loop gate for rule-pack updates, learned skills, booklet overrides, and webhooks."
+}

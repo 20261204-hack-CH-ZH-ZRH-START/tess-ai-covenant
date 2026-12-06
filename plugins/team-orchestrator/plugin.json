@@ -1,0 +1,7 @@
+{
+  "id": "team-orchestrator",
+  "version": "1.0.0",
+  "category": "orchestration",
+  "enabled": true,
+  "description": "Coordinates engineering, architecture, security, and research multi-agent teams."
+}

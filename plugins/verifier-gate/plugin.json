@@ -1,0 +1,7 @@
+{
+  "id": "verifier-gate",
+  "version": "1.0.0",
+  "category": "verification",
+  "enabled": true,
+  "description": "VerifierAI deterministic 3-axis separation, date formula, and dual-citation auditor."
+}

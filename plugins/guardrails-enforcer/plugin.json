@@ -1,0 +1,7 @@
+{
+  "id": "guardrails-enforcer",
+  "version": "1.0.0",
+  "category": "safety",
+  "enabled": true,
+  "description": "Brand neutrality, non-diagnosis, red-flag physician gate, and secret redaction."
+}

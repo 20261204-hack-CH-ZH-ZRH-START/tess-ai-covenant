@@ -1,0 +1,7 @@
+{
+  "id": "outcome-evaluator",
+  "version": "1.0.0",
+  "category": "quality",
+  "enabled": true,
+  "description": "Evaluates under-30s Swiss counter ergonomics and 208-row cantonal parity."
+}

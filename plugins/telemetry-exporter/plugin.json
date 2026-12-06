@@ -1,0 +1,7 @@
+{
+  "id": "telemetry-exporter",
+  "version": "1.0.0",
+  "category": "observability",
+  "enabled": true,
+  "description": "Ring-buffered W3C trace span and guardrail audit exporter."
+}

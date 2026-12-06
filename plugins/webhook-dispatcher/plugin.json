@@ -1,0 +1,7 @@
+{
+  "id": "webhook-dispatcher",
+  "version": "1.0.0",
+  "category": "integrations",
+  "enabled": true,
+  "description": "HMAC-SHA256 outbox webhook dispatcher gated by NemoClaw default-deny egress."
+}

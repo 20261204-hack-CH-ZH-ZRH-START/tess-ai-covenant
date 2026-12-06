@@ -1,0 +1,7 @@
+{
+  "id": "inference-router",
+  "version": "1.0.0",
+  "category": "routing",
+  "enabled": true,
+  "description": "Routes requests across System-One Kev-4B, deterministic Zen/T01, and Swiss Apertus-8B/70B."
+}

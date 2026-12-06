@@ -1,0 +1,7 @@
+{
+  "id": "cron-runner",
+  "version": "1.0.0",
+  "category": "operations",
+  "enabled": true,
+  "description": "Deterministic cron runner for daily briefs, sandbox health checks, and RAM session sweeps."
+}

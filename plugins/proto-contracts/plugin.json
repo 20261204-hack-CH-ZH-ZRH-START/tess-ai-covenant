@@ -1,0 +1,7 @@
+{
+  "id": "proto-contracts",
+  "version": "1.0.0",
+  "category": "contracts",
+  "enabled": true,
+  "description": "Protobuf v3 envelope construction and traceparent propagation."
+}

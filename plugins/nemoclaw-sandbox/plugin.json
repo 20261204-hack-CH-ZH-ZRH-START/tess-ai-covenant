@@ -1,0 +1,7 @@
+{
+  "id": "nemoclaw-sandbox",
+  "version": "1.0.0",
+  "category": "sandbox",
+  "enabled": true,
+  "description": "NVIDIA OpenShell / NemoClaw runtime policy loader enforcing UID 65534 and tmpfs sessions."
+}

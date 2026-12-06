@@ -1,0 +1,7 @@
+{
+  "id": "sandbox-health",
+  "version": "1.0.0",
+  "category": "sandbox",
+  "enabled": true,
+  "description": "Live probe verifying default-deny egress, read-only rule-pack mounts, and RAM-only session zero retention."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "memory-manager",
+  "version": "1.0.0",
+  "category": "memory",
+  "enabled": true,
+  "description": "Zero-PII institutional memory curator over workspace/memory/."
+}

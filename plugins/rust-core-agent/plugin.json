@@ -1,0 +1,7 @@
+{
+  "id": "rust-core-agent",
+  "version": "1.0.0",
+  "category": "execution-bridge",
+  "enabled": true,
+  "description": "Typed HTTP/SSE capability bridge to tess-ai-core deterministic 3-axis Swiss rule solver."
+}

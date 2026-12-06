@@ -1,0 +1,7 @@
+{
+  "id": "skill-refiner",
+  "version": "1.0.0",
+  "category": "refinement",
+  "enabled": true,
+  "description": "Quarantine-to-approved skill validator checking brand neutrality and tool allowlists."
+}

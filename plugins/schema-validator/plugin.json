@@ -1,0 +1,7 @@
+{
+  "id": "schema-validator",
+  "version": "1.0.0",
+  "category": "contracts",
+  "enabled": true,
+  "description": "Fail-closed JSON Schema Draft 2020-12 boundary validator."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "dreaming-engine",
+  "version": "1.0.0",
+  "category": "refinement",
+  "enabled": true,
+  "description": "Offline zero-PII synthesis of aggregate traces into quarantined refinement proposals."
+}
