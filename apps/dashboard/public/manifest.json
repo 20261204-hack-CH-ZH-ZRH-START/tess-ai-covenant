@@ -1,0 +1,23 @@
+{
+  "name": "Tess OpenClaw Governance Cockpit",
+  "short_name": "Tess Covenant",
+  "description": "NemoClaw & OpenClaw sandboxed governance plane for Tess — The Trusted Vaccine Navigator",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050808",
+  "theme_color": "#5CE5C5",
+  "icons": [
+    {
+      "src": "/icon-192.svg",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
