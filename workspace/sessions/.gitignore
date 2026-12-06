@@ -1,0 +1,25 @@
+# Ignore all runtime session transcripts; keep only README.md, .gitignore, and empty role .gitkeep markers
+*
+!.gitignore
+!README.md
+!main/
+main/*
+!main/.gitkeep
+!manager/
+manager/*
+!manager/.gitkeep
+!coder/
+coder/*
+!coder/.gitkeep
+!reviewer/
+reviewer/*
+!reviewer/.gitkeep
+!researcher/
+researcher/*
+!researcher/.gitkeep
+!security/
+security/*
+!security/.gitkeep
+!dreamer/
+dreamer/*
+!dreamer/.gitkeep

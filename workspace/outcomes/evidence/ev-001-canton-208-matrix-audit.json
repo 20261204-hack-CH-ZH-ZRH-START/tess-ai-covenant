@@ -1,0 +1,10 @@
+{
+  "evidenceId": "ev-001-canton-208-matrix-audit",
+  "packVersion": "2026-12-02",
+  "cantonsEvaluated": 26,
+  "vaccineFamiliesEvaluated": 8,
+  "totalRows": 208,
+  "statutoryOverrideCantonsVerified": ["AG", "BE", "FR", "GE", "NE", "SO", "TI", "VD"],
+  "llmParticipationInRules": 0.0,
+  "passRate": 1.0
+}

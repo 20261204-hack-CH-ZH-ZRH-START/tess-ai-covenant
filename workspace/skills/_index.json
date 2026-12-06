@@ -1,0 +1,14 @@
+{
+  "version": "1.0.0",
+  "packAnchor": "2026-12-02",
+  "skills": [
+    { "id": "rust-code-review", "path": "rust-code-review/SKILL.md", "status": "approved", "domain": "engineering" },
+    { "id": "openclaw-plugin-dev", "path": "openclaw-plugin-dev/SKILL.md", "status": "approved", "domain": "engineering" },
+    { "id": "ai-core-debugging", "path": "ai-core-debugging/SKILL.md", "status": "approved", "domain": "engineering" },
+    { "id": "proto-api-design", "path": "proto-api-design/SKILL.md", "status": "approved", "domain": "contracts" },
+    { "id": "schema-design", "path": "schema-design/SKILL.md", "status": "approved", "domain": "contracts" },
+    { "id": "security-audit", "path": "security-audit/SKILL.md", "status": "approved", "domain": "security" },
+    { "id": "swiss-cantonal-compliance", "path": "swiss-cantonal-compliance/SKILL.md", "status": "approved", "domain": "tess-clinical-law" },
+    { "id": "booklet-relay-verification", "path": "booklet-relay-verification/SKILL.md", "status": "approved", "domain": "tess-booklet-ocr" }
+  ]
+}
