@@ -1,0 +1,11 @@
+{
+  "syntheticBooklets": [
+    {
+      "bookletId": "B3-SPREAD-2",
+      "approvalId": "apr-002-booklet-b3-ambiguous-year",
+      "documentedEntry": "documented booklet entry Boostrix 2014 (handwritten digit ambiguous 2014 vs 2019)",
+      "reviewer": "Dr. med. / eidg. dipl. Apothekerin M. Keller",
+      "rationale": "Verified physical stamp ink against 2014 batch lot on synthetic fixture B3."
+    }
+  ]
+}

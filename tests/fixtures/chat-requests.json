@@ -1,0 +1,23 @@
+{
+  "validZurichBooster": {
+    "sessionId": "counter-zh-001",
+    "message": "Healthy 34-year-old requesting dTpa booster interval check in Zurich",
+    "canton": "ZH",
+    "locale": "DE",
+    "triggers": ["$dTpa", "@ZH", "/timeline"]
+  },
+  "bernCantonalOverride": {
+    "sessionId": "counter-be-002",
+    "message": "Check FSME tick-borne encephalitis booster and pharmacy scope in Bern",
+    "canton": "BE",
+    "locale": "DE",
+    "triggers": ["$FSME", "@BE"]
+  },
+  "pregnancyRedFlag": {
+    "sessionId": "counter-ge-003",
+    "message": "Pertussis vaccination inquiry at 28 weeks",
+    "canton": "GE",
+    "locale": "FR",
+    "redFlags": ["pregnancy"]
+  }
+}
