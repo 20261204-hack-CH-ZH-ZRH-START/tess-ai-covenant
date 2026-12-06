@@ -1,0 +1,7 @@
+environment: production
+authMode: bearer-required
+defaultBindHost: 0.0.0.0
+defaultDenyEgress: true
+ramOnlySessions: true
+secretBackend: azure-key-vault-managed-identity
+requireDualPharmacistSignOffOnRulePack: true

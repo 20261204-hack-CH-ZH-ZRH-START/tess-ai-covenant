@@ -1,0 +1,15 @@
+mounts:
+  - path: /app/openclaw
+    mode: ro
+    description: Immutable OpenClaw and NemoClaw sandbox configurations
+  - path: /app/workspace/knowledge
+    mode: ro
+    description: Frozen 2026-12-02 Swiss BAG/EKIF/T01/KLV reference rules
+  - path: /app/workspace/sessions
+    mode: tmpfs
+    options: [rw, noexec, nosuid, "size=64m"]
+    description: Ephemeral RAM-only encounter memory wiped on session-end
+  - path: /tmp
+    mode: tmpfs
+    options: [rw, noexec, nosuid, "size=32m"]
+    description: Ephemeral scratch buffer

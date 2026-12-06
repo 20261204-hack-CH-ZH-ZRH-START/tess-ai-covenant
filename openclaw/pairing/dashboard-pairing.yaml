@@ -1,0 +1,6 @@
+peer: tess-covenant-dashboard
+publicUrlEnv: NEXT_PUBLIC_COVENANT_GATEWAY_URL
+corsOriginsEnv: OPENCLAW_CORS_ALLOWED_ORIGINS
+realtimeStreamPath: /v1/gateway/events
+governanceSnapshotPath: /v1/gateway/governance
+approvalsEndpoint: /v1/gateway/approvals/:id

@@ -1,0 +1,17 @@
+routes:
+  - id: counter-3axis-eval
+    matchTriggers: ["/evaluate", "/canton", "/calc"]
+    leadAgent: main
+    deterministicEngine: tess-ai-core
+    verifierAgent: verifier
+  - id: booklet-relay-diff
+    matchTriggers: ["/booklet", "@B1", "@B2", "@B3", "@B4", "@B5"]
+    leadAgent: researcher
+    verifierAgent: verifier
+  - id: patient-handout-part-a
+    matchTriggers: ["/patient"]
+    leadAgent: docs
+    guardrailAgent: guardrails
+  - id: ram-session-wipe
+    matchTriggers: ["/wipe"]
+    leadAgent: ops

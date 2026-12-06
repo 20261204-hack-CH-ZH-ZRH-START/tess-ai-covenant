@@ -1,0 +1,8 @@
+channel: nemotron-voice
+transport: full-duplex-websocket
+diarizationModel: nvidia/Nemotron-3-Diarization
+speakerRoles:
+  S0: Pharmacist
+  S1: Patient
+  S2: Background Interference Suppressed
+allowCloudTtsForPatientText: false

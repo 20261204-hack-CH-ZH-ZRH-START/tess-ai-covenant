@@ -1,0 +1,13 @@
+apiVersion: openclaw.io/v1
+kind: TelemetryPolicy
+spec:
+  w3cTraceContext: true
+  ringBufferMaxEvents: 200
+  redactSecretFields: true
+  logPatientInputs: false
+  logBookletImages: false
+  cacheControlHeader: no-store
+  slaBudgetsMs:
+    counterVerdictTarget: 20000
+    counterVerdictHardCeiling: 30000
+    guardrailHookCeiling: 50

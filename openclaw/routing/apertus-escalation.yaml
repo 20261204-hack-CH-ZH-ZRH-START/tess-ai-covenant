@@ -1,0 +1,9 @@
+tier: system-two-sovereign
+models:
+  standard: apertus-8b
+  heavy: apertus-70b
+triggers:
+  - conformal_abstention
+  - cross_spread_booklet_ambiguity
+  - multilingual_patient_explainer_synthesis
+neverOverrideDeterministicRules: true

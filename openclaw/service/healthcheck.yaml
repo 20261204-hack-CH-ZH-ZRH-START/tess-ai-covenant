@@ -1,0 +1,8 @@
+gatewayHealth:
+  path: /healthz
+  expectedStatus: 200
+  timeoutMs: 3000
+workerHealth:
+  path: /healthz
+  expectedStatus: 200
+  timeoutMs: 3000

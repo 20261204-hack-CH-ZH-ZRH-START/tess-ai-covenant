@@ -1,0 +1,7 @@
+effect: ask
+approverRole: licensed-swiss-pharmacist-or-governance-lead
+capabilities:
+  - rule_pack.promote
+  - skills.promote_from_quarantine
+  - booklet.override_ambiguous_dose
+  - webhook.dispatch_external

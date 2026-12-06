@@ -1,0 +1,5 @@
+preset: local-dev-loopback
+bindHostDefault: 127.0.0.1
+defaultDenyEgress: true
+ramOnlyPatientSessions: true
+allowOptionalLocalAuth: true

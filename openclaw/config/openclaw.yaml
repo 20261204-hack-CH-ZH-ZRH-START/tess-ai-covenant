@@ -1,0 +1,15 @@
+apiVersion: openclaw.io/v1
+kind: GatewayRuntimeConfig
+metadata:
+  name: tess-ai-covenant
+  product: Tess — The Trusted Vaccine Navigator
+spec:
+  hostEnv: OPENCLAW_HOST
+  portEnv: TESS_AI_COVENANT_PORT
+  upstreamCoreEnv: TESS_AI_CORE_URL
+  rulePackVersionEnv: TESS_RULE_PACK_VERSION
+  klvEffectiveDateEnv: TESS_KLV_EFFECTIVE_DATE
+  sessionRetention: ram-only-tmpfs
+  brandNeutrality: strict-antigen-first
+  diagnosticMode: forbidden
+  locales: [DE, FR, IT, EN, ES]

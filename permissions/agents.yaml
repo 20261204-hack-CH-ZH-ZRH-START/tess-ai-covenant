@@ -1,0 +1,19 @@
+agents:
+  main:
+    tier: system-one
+    allowedCapabilities: [rust_core.evaluate_three_axis, rust_core.lookup_canton_t01, rust_core.compute_dose_interval]
+  guardrails:
+    tier: deterministic
+    allowedCapabilities: [rust_core.retrieve_citation_d01_d05]
+  verifier:
+    tier: deterministic
+    allowedCapabilities: [rust_core.lookup_canton_t01, rust_core.compute_dose_interval, rust_core.retrieve_citation_d01_d05]
+  researcher:
+    tier: system-two
+    allowedCapabilities: [booklet.propose_relay_diff, rust_core.retrieve_citation_d01_d05]
+  docs:
+    tier: system-two
+    allowedCapabilities: [patient.render_neutral_handout, rust_core.retrieve_citation_d01_d05]
+  ops:
+    tier: system-one
+    allowedCapabilities: [session.wipe_ram]

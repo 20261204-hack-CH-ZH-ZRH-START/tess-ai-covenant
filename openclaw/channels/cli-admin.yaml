@@ -1,0 +1,13 @@
+channel: cli-admin
+transport: local-loopback
+allowedCommands:
+  - dev
+  - doctor
+  - gateway
+  - sync-proto
+  - sync-schemas
+  - sync-workspace
+  - install-skills
+  - sandbox-status
+  - sandbox-logs
+  - policy-apply

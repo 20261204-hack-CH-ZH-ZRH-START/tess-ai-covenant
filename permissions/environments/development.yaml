@@ -1,0 +1,5 @@
+environment: development
+authMode: optional-local
+defaultBindHost: 127.0.0.1
+defaultDenyEgress: true
+ramOnlySessions: true

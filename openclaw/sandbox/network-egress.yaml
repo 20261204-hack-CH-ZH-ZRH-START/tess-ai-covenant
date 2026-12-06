@@ -1,0 +1,24 @@
+defaultEgress: deny
+allowInternalLoopback: true
+allowedServicePeers:
+  - service: tess-ai-core
+    envRef: TESS_AI_CORE_URL
+    protocols: [http, sse]
+blockedCategories:
+  - public-internet-egress
+  - cloud-ocr-api
+  - third-party-telemetry
+  - unapproved-webhook-destinations
+approvedExternalReferenceLinksDisplayOnly:
+  - id: L01
+    domain: infovac.ch
+    mode: citation-link-only-no-server-fetch
+  - id: L02
+    domain: swissmedicinfo.ch
+    mode: citation-link-only-no-server-fetch
+  - id: L03
+    domain: bag.admin.ch
+    mode: citation-link-only-no-server-fetch
+  - id: L04
+    domain: fedlex.admin.ch
+    mode: citation-link-only-no-server-fetch

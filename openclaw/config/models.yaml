@@ -1,0 +1,21 @@
+apiVersion: openclaw.io/v1
+kind: CognitiveModelMatrix
+spec:
+  sentinelPreGate:
+    model: llama-prompt-guard-2-86m
+    suspicionThreshold: 0.25
+    actionOnExceed: quarantine_and_block
+  systemOneFastTier:
+    contract: /v1/systemone
+    primary: kev-4b
+    edgeFallback: kev-0.8b
+    conformalAlpha: 0.05
+    abstainOnMultiLabelSet: true
+  deterministicSolver:
+    engine: gorules-zen-t01
+    llmParticipation: 0.0
+    packVersion: "2026-12-02"
+  systemTwoDeliberation:
+    standard: apertus-8b
+    heavyEscalation: apertus-70b
+    sovereignty: swiss-ai-initiative-apache-2.0

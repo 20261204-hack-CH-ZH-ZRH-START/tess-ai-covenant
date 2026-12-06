@@ -1,0 +1,8 @@
+peer: tess-ai-core
+upstreamUrlEnv: TESS_AI_CORE_URL
+protocol: http-json-and-sse
+propagateHeaders:
+  - traceparent
+  - x-openclaw-session
+  - x-nemoclaw-policy
+fallbackMode: deterministic-covenant-three-axis

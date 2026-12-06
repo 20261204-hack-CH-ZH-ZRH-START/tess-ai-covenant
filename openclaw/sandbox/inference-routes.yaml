@@ -1,0 +1,15 @@
+inferenceRoutingPolicy:
+  allowHostedExternalPayloadEgress: false
+  tiers:
+    - name: sentinel
+      model: llama-prompt-guard-2-86m
+      residency: sovereign-sandbox
+    - name: system-one
+      modelEnv: TESS_SYSTEM_ONE_MODEL
+      residency: sovereign-sandbox
+    - name: deterministic-rules
+      engine: gorules-zen-t01
+      residency: in-process-memory
+    - name: system-two
+      modelEnv: TESS_SYSTEM_TWO_MODEL
+      residency: swiss-sovereign-apertus

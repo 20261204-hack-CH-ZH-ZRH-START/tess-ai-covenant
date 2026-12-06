@@ -1,0 +1,9 @@
+tier: system-one
+endpointContract: /v1/systemone
+models:
+  - kev-4b
+  - kev-0.8b
+questionTypes: [Noul, Choice, Score]
+conformalCoverageTarget: 0.95
+escalateWhenPredictionSetGreaterThan: 1
+rejectAndQuarantineOnEmptySet: true

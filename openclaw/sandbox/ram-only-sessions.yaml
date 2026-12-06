@@ -1,0 +1,18 @@
+policyId: ram-only-patient-sessions
+enforceZeroDiskRetention: true
+backingStore: tmpfs
+maxTtlSecondsEnv: NEMOCLAW_SESSION_TTL_SECONDS
+wipeTriggers:
+  - explicit_pharmacist_wipe_button
+  - slash_wipe_command
+  - session_ttl_expiry
+  - container_shutdown
+responseHeaders:
+  Cache-Control: no-store
+  Clear-Site-Data-On-Wipe: "\"cache\", \"storage\""
+prohibitedPersistence:
+  - localStorage
+  - IndexedDB
+  - cookies_with_patient_state
+  - sqlite_disk_file
+  - request_body_logs

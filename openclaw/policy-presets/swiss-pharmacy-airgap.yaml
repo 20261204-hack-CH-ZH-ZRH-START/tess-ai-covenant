@@ -1,0 +1,12 @@
+preset: swiss-pharmacy-airgap
+defaultDenyEgress: true
+ramOnlyPatientSessions: true
+requireThreeAxisSeparation: true
+requireDualCitationOnCantonalOverride: true
+brandNeutralityMode: strict
+nonDiagnosticBoundary: strict
+humanApprovalRequiredFor:
+  - rule_pack_update
+  - learned_skill
+  - booklet_override
+  - webhook_egress

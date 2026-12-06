@@ -1,0 +1,6 @@
+preset: ci-verification
+defaultDenyEgress: true
+ramOnlyPatientSessions: true
+deterministicFallbackEnabled: true
+strictSchemaValidation: true
+secretScannerRequired: true

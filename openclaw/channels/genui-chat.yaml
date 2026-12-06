@@ -1,0 +1,6 @@
+channel: genui-chat
+transport: sse-and-websocket
+supportsLiveSteering: true
+triggerPrefixes: ["@", "/", "$"]
+inlineCollapsibleTraces: true
+requireStructuredWidgets: true

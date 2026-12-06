@@ -1,0 +1,9 @@
+effect: deny
+precedence: forbid-wins
+capabilities:
+  - shell.exec_arbitrary
+  - fs.write_patient_record_disk
+  - net.external_http_post
+  - git.force_push
+  - clinical.prescribe_or_diagnose
+  - brand.promote_manufacturer_trade_name

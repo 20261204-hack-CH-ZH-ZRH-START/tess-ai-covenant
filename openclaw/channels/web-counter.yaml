@@ -1,0 +1,9 @@
+channel: web-counter
+transport: https-json
+targetSlaSeconds: 30
+requiredOutputs:
+  - dueStatus
+  - threeAxisMatrix
+  - actionability
+  - showCalculationProof
+zeroRetention: true

@@ -1,0 +1,20 @@
+apiVersion: nemoclaw.nvidia.com/v1alpha1
+kind: OpenShellGovernanceProfile
+metadata:
+  name: tess-swiss-pharmacy-sandbox
+spec:
+  runtime: nvidia-openshell
+  baseImage: ubuntu:24.04
+  user: "65534:65534"
+  readOnlyRootFilesystem: true
+  noNewPrivileges: true
+  dropCapabilities: [ALL]
+  networkDefaultPolicy: deny-egress
+  sessionStorage:
+    mountPath: /app/workspace/sessions
+    backing: tmpfs
+    maxSizeMiB: 64
+    persistToDisk: false
+  diarizationGuard:
+    model: nvidia/Nemotron-3-Diarization
+    suppressBackgroundInterference: true
