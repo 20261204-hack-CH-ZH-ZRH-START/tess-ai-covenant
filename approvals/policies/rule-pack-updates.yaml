@@ -1,0 +1,5 @@
+targetType: rule_pack_update
+requireHumanApproval: true
+requiredRole: governance-pharmacist
+requireSha256Digest: true
+requireDualCitationRegressionPass: true

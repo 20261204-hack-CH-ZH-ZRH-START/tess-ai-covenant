@@ -1,0 +1,14 @@
+{
+  "traceId": "00-4bf92f3577b34da6a3ce929d0e0e4736-00f067aa0ba902b7-01",
+  "workflow": "counter-three-axis-evaluation",
+  "syntheticFixture": true,
+  "canton": "ZH",
+  "totalDurationMs": 142,
+  "spans": [
+    { "step": "hook.user_prompt_submit", "durationMs": 4, "status": "ok" },
+    { "step": "hook.pre_tool_use", "durationMs": 2, "status": "ok" },
+    { "step": "bridge.rust_core_call", "durationMs": 118, "status": "ok" },
+    { "step": "hook.post_tool_use", "durationMs": 6, "status": "ok" },
+    { "step": "hook.pre_response", "durationMs": 12, "status": "ok" }
+  ]
+}

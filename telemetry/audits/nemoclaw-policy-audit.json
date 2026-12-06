@@ -1,0 +1,12 @@
+{
+  "auditId": "aud-nemoclaw-2026-12-06",
+  "runtime": "nvidia-openshell",
+  "preset": "swiss-pharmacy-airgap",
+  "checks": {
+    "nonRootUser65534": true,
+    "readOnlyRootFilesystem": true,
+    "defaultDenyNetworkEgress": true,
+    "ramOnlyTmpfsPatientSessions": true,
+    "zeroCommittedSecrets": true
+  }
+}

@@ -1,0 +1,6 @@
+targetType: learned_skill
+requireHumanApproval: true
+stagingFolder: workspace/skills/quarantine
+destinationFolder: workspace/skills/approved
+forbidBrandPromotion: true
+forbidPatientDataExamples: true

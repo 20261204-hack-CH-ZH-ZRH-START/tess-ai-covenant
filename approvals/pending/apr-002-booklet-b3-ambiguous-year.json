@@ -1,0 +1,9 @@
+{
+  "id": "apr-002-booklet-b3-ambiguous-year",
+  "status": "pending",
+  "targetType": "booklet_override",
+  "title": "Human-in-the-loop Booklet Relay hypothesis check on synthetic fixture B3 spread 2",
+  "requestedBy": "verifier",
+  "createdAt": "2026-12-06T04:05:00Z",
+  "summary": "Synthetic booklet fixture B3 shows ambiguous handwritten digit ('2014' vs '2019') on recopied dTpa line; awaits pharmacist confirmation."
+}

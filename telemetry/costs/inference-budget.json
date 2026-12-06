@@ -1,0 +1,10 @@
+{
+  "currency": "CHF",
+  "sovereignSelfHosted": true,
+  "tiers": {
+    "sentinel_prompt_guard_86m": { "avgLatencyMs": 19, "externalApiCostChf": 0.0 },
+    "system_one_kev_4b": { "avgLatencyMs": 8, "externalApiCostChf": 0.0 },
+    "deterministic_zen_t01": { "avgLatencyMs": 2, "externalApiCostChf": 0.0 },
+    "system_two_apertus_8b": { "avgLatencyMs": 340, "externalApiCostChf": 0.0 }
+  }
+}

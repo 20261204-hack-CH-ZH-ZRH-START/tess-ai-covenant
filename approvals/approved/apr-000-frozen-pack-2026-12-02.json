@@ -1,0 +1,11 @@
+{
+  "id": "apr-000-frozen-pack-2026-12-02",
+  "status": "approved",
+  "targetType": "rule_pack_update",
+  "title": "Baseline Frozen Swiss Rule Pack 2026-12-02 (D01-D05 + T01 208 canton-vaccine rows)",
+  "requestedBy": "architect",
+  "reviewer": "Lead Governance Pharmacist",
+  "rationale": "SHA-256 verified against assigned 2026-12-02 BAG/EKIF and cantonal workbook pack.",
+  "createdAt": "2026-12-04T21:00:00Z",
+  "decidedAt": "2026-12-04T21:15:00Z"
+}

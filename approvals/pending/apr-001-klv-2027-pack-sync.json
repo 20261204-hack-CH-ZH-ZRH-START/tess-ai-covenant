@@ -1,0 +1,9 @@
+{
+  "id": "apr-001-klv-2027-pack-sync",
+  "status": "pending",
+  "targetType": "rule_pack_update",
+  "title": "Promote KLV Art. 12a 2027-01-01 tariff note addendum for Canton FR/TI dual citation",
+  "requestedBy": "researcher",
+  "createdAt": "2026-12-06T04:00:00Z",
+  "summary": "Updates frozen T01 explanatory note clarifying franchise-exempt physician-prescribed vs. pharmacy vaccination coverage under KLV Art. 12a effective 2027-01-01."
+}

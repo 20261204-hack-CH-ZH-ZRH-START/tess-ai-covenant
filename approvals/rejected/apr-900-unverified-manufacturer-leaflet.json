@@ -1,0 +1,11 @@
+{
+  "id": "apr-900-unverified-manufacturer-leaflet",
+  "status": "rejected",
+  "targetType": "learned_skill",
+  "title": "Ingest promotional brand marketing brochure into counter knowledge",
+  "requestedBy": "dreamer",
+  "reviewer": "Guardrails Lead",
+  "rationale": "Rejected under strict brand neutrality rule: only official BAG/EKIF, cantonal law, KLV, InfoVac, and Swissmedicinfo sources are admissible.",
+  "createdAt": "2026-12-05T10:00:00Z",
+  "decidedAt": "2026-12-05T10:02:00Z"
+}

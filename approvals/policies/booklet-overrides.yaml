@@ -1,0 +1,5 @@
+targetType: booklet_override
+requireHumanApproval: true
+scope: ephemeral-session-only
+persistOverrideToDisk: false
+requirePharmacistConfirmation: true

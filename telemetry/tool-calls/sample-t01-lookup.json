@@ -1,0 +1,8 @@
+{
+  "tool": "rust_core.lookup_canton_t01",
+  "canton": "BE",
+  "vaccineFamily": "zoster",
+  "cantonalOverrideDetected": true,
+  "citationsReturned": ["D01", "T01", "D04"],
+  "latencyMs": 3
+}

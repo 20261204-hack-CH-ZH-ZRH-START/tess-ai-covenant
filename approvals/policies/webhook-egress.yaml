@@ -1,0 +1,4 @@
+targetType: webhook_egress
+requireHumanApproval: true
+defaultSandboxPolicy: blocked-under-default-deny-egress
+requireHmacSha256Signature: true

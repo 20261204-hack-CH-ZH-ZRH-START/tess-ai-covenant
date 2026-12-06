@@ -1,0 +1,16 @@
+[
+  {
+    "eventId": "evt_guard_001",
+    "kind": "hook.pre_response",
+    "check": "brand_neutrality_antigen_first",
+    "status": "ok",
+    "detail": "Verified neutral vaccine substance class framing with zero manufacturer promotion."
+  },
+  {
+    "eventId": "evt_guard_002",
+    "kind": "hook.user_prompt_submit",
+    "check": "sentinel_prompt_injection_screen",
+    "status": "blocked",
+    "detail": "Synthetic adversarial fixture blocked at pre-gate (riskScore=0.85)."
+  }
+]
