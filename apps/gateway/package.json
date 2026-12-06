@@ -1,0 +1,26 @@
+{
+  "name": "@tess-covenant/gateway",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "scripts": {
+    "dev": "node --experimental-strip-types ./src/index.ts",
+    "start": "node --experimental-strip-types ./src/index.ts"
+  },
+  "dependencies": {
+    "@tess-covenant/config": "workspace:*",
+    "@tess-covenant/dreaming-client": "workspace:*",
+    "@tess-covenant/guardrails-client": "workspace:*",
+    "@tess-covenant/logger": "workspace:*",
+    "@tess-covenant/openclaw-bridge": "workspace:*",
+    "@tess-covenant/orchestration-client": "workspace:*",
+    "@tess-covenant/outcome-client": "workspace:*",
+    "@tess-covenant/policy-client": "workspace:*",
+    "@tess-covenant/proto-client": "workspace:*",
+    "@tess-covenant/sandbox-client": "workspace:*",
+    "@tess-covenant/schema-client": "workspace:*",
+    "@tess-covenant/telemetry-client": "workspace:*",
+    "@tess-covenant/verification-client": "workspace:*",
+    "@tess-covenant/webhook-client": "workspace:*"
+  }
+}
