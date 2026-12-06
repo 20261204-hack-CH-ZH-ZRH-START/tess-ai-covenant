@@ -1,0 +1,12 @@
+{
+  "name": "@tess-covenant/worker",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "dependencies": {
+    "@tess-covenant/config": "workspace:*",
+    "@tess-covenant/dreaming-client": "workspace:*",
+    "@tess-covenant/logger": "workspace:*",
+    "@tess-covenant/webhook-client": "workspace:*"
+  }
+}
