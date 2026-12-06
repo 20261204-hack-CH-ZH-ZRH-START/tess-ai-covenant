@@ -1,0 +1,125 @@
+# ==============================================================================
+# LOCAL DEVELOPMENT ONLY — DO NOT USE FOR PRODUCTION DEPLOYMENT
+# Production runs on Azure Container Apps with NVIDIA OpenShell / NemoClaw policy.
+# ==============================================================================
+
+services:
+  gateway:
+    image: tess-ai-covenant:${COVENANT_IMAGE_TAG:-dev}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      OPENCLAW_ENVIRONMENT: ${OPENCLAW_ENVIRONMENT:-development}
+      OPENCLAW_HOST: 0.0.0.0
+      TESS_AI_COVENANT_PORT: ${TESS_AI_COVENANT_PORT:-8082}
+      TESS_AI_CORE_URL: ${TESS_AI_CORE_URL:-http://tess-ai-core:8081}
+      TESS_AI_CORE_TIMEOUT_MS: ${TESS_AI_CORE_TIMEOUT_MS:-8000}
+      TESS_SYSTEM_ONE_MODEL: ${TESS_SYSTEM_ONE_MODEL:-kev-4b}
+      TESS_SYSTEM_TWO_MODEL: ${TESS_SYSTEM_TWO_MODEL:-apertus-8b}
+      TESS_RULE_PACK_VERSION: ${TESS_RULE_PACK_VERSION:-2026-12-02}
+      TESS_DEFAULT_EVAL_DATE: ${TESS_DEFAULT_EVAL_DATE:-2026-12-05}
+      TESS_KLV_EFFECTIVE_DATE: ${TESS_KLV_EFFECTIVE_DATE:-2027-01-01}
+      TESS_DEFAULT_CANTON: ${TESS_DEFAULT_CANTON:-ZH}
+      TESS_SUPPORTED_LOCALES: ${TESS_SUPPORTED_LOCALES:-DE,FR,IT,EN,ES}
+      NEMOCLAW_POLICY_PRESET: ${NEMOCLAW_POLICY_PRESET:-swiss-pharmacy-airgap}
+      NEMOCLAW_DEFAULT_DENY_EGRESS: ${NEMOCLAW_DEFAULT_DENY_EGRESS:-true}
+      NEMOCLAW_RAM_ONLY_SESSIONS: ${NEMOCLAW_RAM_ONLY_SESSIONS:-true}
+      NEMOCLAW_SESSION_TTL_SECONDS: ${NEMOCLAW_SESSION_TTL_SECONDS:-900}
+      NEMOCLAW_MAX_BODY_BYTES: ${NEMOCLAW_MAX_BODY_BYTES:-65536}
+      OPENCLAW_AUTH_MODE: ${OPENCLAW_AUTH_MODE:-optional-local}
+      OPENCLAW_GATEWAY_TOKEN: ${OPENCLAW_GATEWAY_TOKEN}
+      OPENCLAW_WEBHOOK_SECRET: ${OPENCLAW_WEBHOOK_SECRET}
+      OPENCLAW_CORS_ALLOWED_ORIGINS: ${OPENCLAW_CORS_ALLOWED_ORIGINS:-http://localhost:3000}
+    ports:
+      - "127.0.0.1:${TESS_AI_COVENANT_PORT:-8082}:${TESS_AI_COVENANT_PORT:-8082}"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+      - /app/workspace/sessions:rw,noexec,nosuid,size=64m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:${TESS_AI_COVENANT_PORT:-8082}/healthz"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    deploy:
+      resources:
+        limits:
+          cpus: "1.0"
+          memory: 512M
+        reservations:
+          cpus: "0.25"
+          memory: 128M
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - tess_covenant_net
+
+  worker:
+    image: tess-ai-covenant:${COVENANT_IMAGE_TAG:-dev}
+    build:
+      context: .
+      dockerfile: Dockerfile
+    command: ["node", "--experimental-strip-types", "apps/worker/src/index.ts"]
+    depends_on:
+      gateway:
+        condition: service_healthy
+    environment:
+      NODE_ENV: ${NODE_ENV:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      OPENCLAW_ENVIRONMENT: ${OPENCLAW_ENVIRONMENT:-development}
+      OPENCLAW_HOST: 127.0.0.1
+      TESS_AI_COVENANT_PORT: ${TESS_AI_COVENANT_PORT:-8082}
+      TESS_AI_COVENANT_WORKER_PORT: ${TESS_AI_COVENANT_WORKER_PORT:-8089}
+      TESS_AI_CORE_URL: ${TESS_AI_CORE_URL:-http://tess-ai-core:8081}
+      TESS_RULE_PACK_VERSION: ${TESS_RULE_PACK_VERSION:-2026-12-02}
+      NEMOCLAW_POLICY_PRESET: ${NEMOCLAW_POLICY_PRESET:-swiss-pharmacy-airgap}
+      NEMOCLAW_RAM_ONLY_SESSIONS: ${NEMOCLAW_RAM_ONLY_SESSIONS:-true}
+      OPENCLAW_WEBHOOK_SECRET: ${OPENCLAW_WEBHOOK_SECRET}
+    expose:
+      - "${TESS_AI_COVENANT_WORKER_PORT:-8089}"
+    read_only: true
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=32m
+      - /app/workspace/sessions:rw,noexec,nosuid,size=32m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:${TESS_AI_COVENANT_WORKER_PORT:-8089}/healthz"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+    deploy:
+      resources:
+        limits:
+          cpus: "0.50"
+          memory: 256M
+        reservations:
+          cpus: "0.10"
+          memory: 64M
+    restart: unless-stopped
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
+    networks:
+      - tess_covenant_net
+
+networks:
+  tess_covenant_net:
+    driver: bridge
