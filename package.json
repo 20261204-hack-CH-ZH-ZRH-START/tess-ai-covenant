@@ -1,0 +1,37 @@
+{
+  "name": "tess-ai-covenant",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenClaw & NemoClaw / NVIDIA OpenShell sandboxed governance plane for Tess — The Trusted Vaccine Navigator",
+  "type": "module",
+  "engines": {
+    "node": ">=22.6.0",
+    "pnpm": ">=9.0.0"
+  },
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "node --experimental-strip-types apps/gateway/src/index.ts",
+    "start": "node --experimental-strip-types apps/gateway/src/index.ts",
+    "worker": "node --experimental-strip-types apps/worker/src/index.ts",
+    "cli": "node --experimental-strip-types apps/cli/src/index.ts",
+    "typecheck": "tsc --noEmit && tsc -p apps/dashboard/tsconfig.json --noEmit",
+    "test": "node --experimental-strip-types --test tests/unit/*.test.ts tests/integration/*.test.ts tests/e2e/*.test.ts tests/smoke/*.test.ts",
+    "test:unit": "node --experimental-strip-types --test tests/unit/*.test.ts",
+    "test:integration": "node --experimental-strip-types --test tests/integration/*.test.ts",
+    "test:e2e": "node --experimental-strip-types --test tests/e2e/*.test.ts",
+    "test:smoke": "node --experimental-strip-types --test tests/smoke/*.test.ts",
+    "validate": "node --experimental-strip-types scripts/validate-workspace.ts && node --experimental-strip-types scripts/validate-permissions.ts && node --experimental-strip-types scripts/validate-sandbox-policy.ts && node --experimental-strip-types scripts/check-env-sync.ts && node --experimental-strip-types scripts/secret-scan.ts",
+    "secret-scan": "node --experimental-strip-types scripts/secret-scan.ts",
+    "smoke": "node --experimental-strip-types scripts/smoke-gateway.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/20261204-hack-CH-ZH-ZRH-START/tess-ai-covenant.git"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

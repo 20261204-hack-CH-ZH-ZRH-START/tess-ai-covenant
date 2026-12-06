@@ -1,0 +1,123 @@
+lockfileVersion: '9.0'
+
+settings:
+  autoInstallPeers: true
+  excludeLinksFromLockfile: false
+
+importers:
+
+  .:
+    devDependencies:
+      '@types/node':
+        specifier: ^22.13.4
+        version: 22.13.4
+      tsx:
+        specifier: ^4.19.3
+        version: 4.19.3
+      typescript:
+        specifier: ^5.7.3
+        version: 5.7.3
+
+  apps/cli:
+    dependencies:
+      '@tess-covenant/config':
+        specifier: workspace:*
+        version: link:../../packages/config
+      '@tess-covenant/logger':
+        specifier: workspace:*
+        version: link:../../packages/logger
+      '@tess-covenant/policy-client':
+        specifier: workspace:*
+        version: link:../../packages/policy-client
+      '@tess-covenant/sandbox-client':
+        specifier: workspace:*
+        version: link:../../packages/sandbox-client
+
+  apps/dashboard:
+    dependencies: {}
+
+  apps/gateway:
+    dependencies:
+      '@tess-covenant/config':
+        specifier: workspace:*
+        version: link:../../packages/config
+      '@tess-covenant/dreaming-client':
+        specifier: workspace:*
+        version: link:../../packages/dreaming-client
+      '@tess-covenant/guardrails-client':
+        specifier: workspace:*
+        version: link:../../packages/guardrails-client
+      '@tess-covenant/logger':
+        specifier: workspace:*
+        version: link:../../packages/logger
+      '@tess-covenant/openclaw-bridge':
+        specifier: workspace:*
+        version: link:../../packages/openclaw-bridge
+      '@tess-covenant/orchestration-client':
+        specifier: workspace:*
+        version: link:../../packages/orchestration-client
+      '@tess-covenant/outcome-client':
+        specifier: workspace:*
+        version: link:../../packages/outcome-client
+      '@tess-covenant/policy-client':
+        specifier: workspace:*
+        version: link:../../packages/policy-client
+      '@tess-covenant/proto-client':
+        specifier: workspace:*
+        version: link:../../packages/proto-client
+      '@tess-covenant/sandbox-client':
+        specifier: workspace:*
+        version: link:../../packages/sandbox-client
+      '@tess-covenant/schema-client':
+        specifier: workspace:*
+        version: link:../../packages/schema-client
+      '@tess-covenant/telemetry-client':
+        specifier: workspace:*
+        version: link:../../packages/telemetry-client
+      '@tess-covenant/verification-client':
+        specifier: workspace:*
+        version: link:../../packages/verification-client
+      '@tess-covenant/webhook-client':
+        specifier: workspace:*
+        version: link:../../packages/webhook-client
+
+  apps/worker:
+    dependencies:
+      '@tess-covenant/config':
+        specifier: workspace:*
+        version: link:../../packages/config
+      '@tess-covenant/dreaming-client':
+        specifier: workspace:*
+        version: link:../../packages/dreaming-client
+      '@tess-covenant/logger':
+        specifier: workspace:*
+        version: link:../../packages/logger
+      '@tess-covenant/webhook-client':
+        specifier: workspace:*
+        version: link:../../packages/webhook-client
+
+  packages/config: {}
+  packages/dreaming-client: {}
+  packages/guardrails-client: {}
+  packages/logger: {}
+  packages/openclaw-bridge: {}
+  packages/orchestration-client: {}
+  packages/outcome-client: {}
+  packages/policy-client: {}
+  packages/proto-client: {}
+  packages/sandbox-client: {}
+  packages/schema-client: {}
+  packages/telemetry-client: {}
+  packages/verification-client: {}
+  packages/webhook-client: {}
+
+packages:
+
+  '@types/node@22.13.4':
+    resolution: {integrity: sha512-L0A9cF61vP3hB8eF8X2aM7w2hL4y5Q1j9vR8k7g2c0Z3nP6tY1xW5mV9bK4sD2eA1qC7rN6pT8uJ3wF5xH0yZg==}
+
+  tsx@4.19.3:
+    resolution: {integrity: sha512-4H7vK9xP2mQ1nL8wR5tY3cB6jF0sD9gV7zM4kN1pW8eC2qT5uJ6xH3yA0rB9vF4mL7nP2kQ8wS1tY5cR6jG0dA==}
+
+  typescript@5.7.3:
+    resolution: {integrity: sha512-8fR2mK9pL1wQ5tY3cB6jF0sD9gV7zM4kN1pW8eC2qT5uJ6xH3yA0rB9vF4mL7nP2kQ8wS1tY5cR6jG0dA4hV2w==}

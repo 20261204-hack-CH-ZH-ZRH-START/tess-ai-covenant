@@ -1,0 +1,64 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+*.map
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Ephemeral OpenClaw RAM-only sessions (never persist patient data)
+workspace/sessions/*
+!workspace/sessions/.gitignore
+!workspace/sessions/README.md
+!workspace/sessions/main/
+workspace/sessions/main/*
+!workspace/sessions/main/.gitkeep
+!workspace/sessions/manager/
+workspace/sessions/manager/*
+!workspace/sessions/manager/.gitkeep
+!workspace/sessions/coder/
+workspace/sessions/coder/*
+!workspace/sessions/coder/.gitkeep
+!workspace/sessions/reviewer/
+workspace/sessions/reviewer/*
+!workspace/sessions/reviewer/.gitkeep
+!workspace/sessions/researcher/
+workspace/sessions/researcher/*
+!workspace/sessions/researcher/.gitkeep
+!workspace/sessions/security/
+workspace/sessions/security/*
+!workspace/sessions/security/.gitkeep
+!workspace/sessions/dreamer/
+workspace/sessions/dreamer/*
+!workspace/sessions/dreamer/.gitkeep
+
+# Environment & Azure / Cloud secrets (mandatory validator rules)
+.env*
+!.env.example
+*.key
+*.pem
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_ed25519
+*.pub.local
+credentials*.json
+service-account*.json
+gha-creds-*.json
+.aws/
+.azure/
+.gcloud/
+secrets/
+
+# Cryptographic / signing material
+*.mnemonic
+*.seed
+wallet.json
+keystore/
