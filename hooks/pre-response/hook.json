@@ -1,0 +1,7 @@
+{
+  "id": "pre-response",
+  "phase": "pre-response",
+  "order": 40,
+  "blocking": true,
+  "description": "Enforces strict brand neutrality, non-diagnosis framing, red-flag physician escalation, and secret-leakage redaction prior to egress."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "session-end",
+  "phase": "session-end",
+  "order": 50,
+  "blocking": false,
+  "description": "Purges ephemeral in-RAM patient session state and emits Clear-Site-Data zero-retention headers."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "pre-tool-use",
+  "phase": "pre-tool-use",
+  "order": 20,
+  "blocking": true,
+  "description": "Evaluates Forbid-Wins tool capability policy across permissions/allow.yaml, ask.yaml, and deny.yaml before any downstream invocation."
+}

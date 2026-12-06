@@ -1,0 +1,7 @@
+{
+  "id": "user-prompt-submit",
+  "phase": "user-prompt-submit",
+  "order": 10,
+  "blocking": true,
+  "description": "NFKC canonicalization, hidden-Unicode stripping, adversarial prompt-injection screen, and cryptographic untrusted evidence delimitation."
+}

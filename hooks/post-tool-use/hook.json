@@ -1,0 +1,7 @@
+{
+  "id": "post-tool-use",
+  "phase": "post-tool-use",
+  "order": 30,
+  "blocking": true,
+  "description": "Verifies deterministic 3-axis provenance, D01-D05/T01 citations, KLV 2027-01-01 anchor, and formula completeness after tool execution."
+}
