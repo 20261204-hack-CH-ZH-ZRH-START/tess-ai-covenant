@@ -1,0 +1,14 @@
+{
+  "name": "@tess-covenant/cli",
+  "version": "1.0.0",
+  "type": "module",
+  "bin": {
+    "tess-covenant": "./src/index.ts"
+  },
+  "dependencies": {
+    "@tess-covenant/config": "workspace:*",
+    "@tess-covenant/logger": "workspace:*",
+    "@tess-covenant/policy-client": "workspace:*",
+    "@tess-covenant/sandbox-client": "workspace:*"
+  }
+}
